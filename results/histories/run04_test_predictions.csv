@@ -1,0 +1,182 @@
+rel_path,true,pred,confidence
+test/akara/akara_155.jpg,akara,akara,0.973
+test/banga soup/banga_90.jpg,banga soup,banga soup,0.983
+test/banga soup/banga_96.jpg,banga soup,banga soup,0.996
+test/ewedu soup/ewedu_276.jpg,ewedu soup,ewedu soup,1.0
+test/jollof rice/jollof_368.jpg,jollof rice,jollof rice,0.999
+test/moimoi/moimoi_196.jpg,moimoi,moimoi,0.76
+test/moimoi/moimoi_216.jpg,moimoi,moimoi,0.898
+test/ogbono soup/ogbono_337.jpg,ogbono soup,ogbono soup,0.987
+test/ogbono soup/ogbono_339.jpg,ogbono soup,ogbono soup,0.997
+test/ogbono soup/ogbono_340.jpg,ogbono soup,ogbono soup,0.971
+test/ogbono soup/ogbono_349.jpg,ogbono soup,ogbono soup,0.998
+test/ogbono soup/ogbono_353.jpg,ogbono soup,ogbono soup,0.998
+test/ogbono soup/ogbono_354.jpg,ogbono soup,ogbono soup,1.0
+test/okra soup/okra_362.jpg,okra soup,okra soup,0.681
+test/okra soup/okra_385.jpg,okra soup,edikaikong soup,0.641
+train/akara/akara_11.jpg,akara,akara,0.997
+train/akara/akara_119.jpg,akara,akara,0.997
+train/akara/akara_132.jpg,akara,akara,0.448
+train/akara/akara_143.jpg,akara,akara,0.998
+train/akara/akara_24.jpg,akara,akara,1.0
+train/akara/akara_27.jpg,akara,masa,0.79
+train/akara/akara_35.jpg,akara,akara,0.491
+train/akara/akara_38.jpg,akara,moimoi,0.894
+train/akara/akara_39.jpg,akara,akara,0.812
+train/akara/akara_48.jpg,akara,akara,0.981
+train/akara/akara_57.jpg,akara,akara,0.995
+train/akara/akara_67.jpg,akara,akara,0.978
+train/akara/akara_68.jpg,akara,akara,0.993
+train/akara/akara_70.jpg,akara,akara,0.737
+train/akara/akara_79.jpg,akara,akara,0.974
+train/akara/akara_91.jpg,akara,akara,0.998
+train/banga soup/banga_14.jpg,banga soup,banga soup,1.0
+train/banga soup/banga_22.jpg,banga soup,egusi soup,0.843
+train/banga soup/banga_27.jpg,banga soup,banga soup,0.978
+train/banga soup/banga_32.jpg,banga soup,banga soup,0.927
+train/banga soup/banga_39.jpg,banga soup,ogbono soup,0.837
+train/banga soup/banga_42.jpg,banga soup,banga soup,0.97
+train/banga soup/banga_64.jpg,banga soup,banga soup,0.995
+train/banga soup/banga_75.jpg,banga soup,banga soup,0.971
+train/banga soup/banga_82.jpg,banga soup,ogbono soup,0.637
+train/banga soup/banga_9.jpg,banga soup,banga soup,0.998
+train/edikaikong soup/edikaikong_19.jpg,edikaikong soup,edikaikong soup,0.993
+train/edikaikong soup/edikaikong_27.jpg,edikaikong soup,edikaikong soup,0.978
+train/edikaikong soup/edikaikong_55.jpg,edikaikong soup,edikaikong soup,0.982
+train/edikaikong soup/edikaikong_6.jpg,edikaikong soup,edikaikong soup,0.73
+train/edikaikong soup/edikaikong_60.jpg,edikaikong soup,edikaikong soup,0.997
+train/edikaikong soup/edikaikong_66.jpg,edikaikong soup,edikaikong soup,0.98
+train/edikaikong soup/edikaikong_75.jpg,edikaikong soup,edikaikong soup,0.92
+train/edikaikong soup/edikaikong_87.jpg,edikaikong soup,edikaikong soup,0.695
+train/edikaikong soup/edikaikong_88.jpg,edikaikong soup,edikaikong soup,0.999
+train/edikaikong soup/edikaikong_90.jpg,edikaikong soup,edikaikong soup,0.646
+train/edikaikong soup/edikaikong_91.jpg,edikaikong soup,edikaikong soup,0.996
+train/edikaikong soup/edikaikong_93.jpg,edikaikong soup,edikaikong soup,0.997
+train/egusi soup/egusi_1.jpg,egusi soup,egusi soup,1.0
+train/egusi soup/egusi_10.jpg,egusi soup,egusi soup,0.994
+train/egusi soup/egusi_123.jpg,egusi soup,egusi soup,0.996
+train/egusi soup/egusi_133.jpg,egusi soup,egusi soup,1.0
+train/egusi soup/egusi_160.jpg,egusi soup,egusi soup,1.0
+train/egusi soup/egusi_168.jpg,egusi soup,egusi soup,0.999
+train/egusi soup/egusi_179.jpg,egusi soup,egusi soup,0.989
+train/egusi soup/egusi_2.jpg,egusi soup,egusi soup,1.0
+train/egusi soup/egusi_218.jpg,egusi soup,egusi soup,1.0
+train/egusi soup/egusi_224.jpg,egusi soup,egusi soup,0.999
+train/egusi soup/egusi_261.jpg,egusi soup,egusi soup,0.985
+train/egusi soup/egusi_276.jpg,egusi soup,egusi soup,1.0
+train/egusi soup/egusi_281.jpg,egusi soup,egusi soup,0.86
+train/egusi soup/egusi_287.jpg,egusi soup,egusi soup,0.995
+train/egusi soup/egusi_288.jpg,egusi soup,egusi soup,1.0
+train/egusi soup/egusi_295.jpg,egusi soup,egusi soup,0.999
+train/egusi soup/egusi_298.jpg,egusi soup,egusi soup,0.999
+train/egusi soup/egusi_320.jpg,egusi soup,egusi soup,0.98
+train/egusi soup/egusi_331.jpg,egusi soup,egusi soup,0.997
+train/egusi soup/egusi_355.jpg,egusi soup,egusi soup,1.0
+train/egusi soup/egusi_45.jpg,egusi soup,egusi soup,1.0
+train/egusi soup/egusi_47.jpg,egusi soup,egusi soup,1.0
+train/egusi soup/egusi_57.jpg,egusi soup,egusi soup,0.989
+train/egusi soup/egusi_66.jpg,egusi soup,egusi soup,1.0
+train/egusi soup/egusi_92.jpg,egusi soup,egusi soup,0.996
+train/egusi soup/egusi_96.jpg,egusi soup,banga soup,0.509
+train/ewedu soup/ewedu_118.jpg,ewedu soup,ewedu soup,0.951
+train/ewedu soup/ewedu_121.jpg,ewedu soup,ewedu soup,0.709
+train/ewedu soup/ewedu_125.jpg,ewedu soup,ewedu soup,1.0
+train/ewedu soup/ewedu_13.jpg,ewedu soup,ewedu soup,1.0
+train/ewedu soup/ewedu_130.jpg,ewedu soup,ewedu soup,0.997
+train/ewedu soup/ewedu_168.jpg,ewedu soup,ewedu soup,0.696
+train/ewedu soup/ewedu_183.jpg,ewedu soup,ewedu soup,0.999
+train/ewedu soup/ewedu_199.jpg,ewedu soup,ewedu soup,0.995
+train/ewedu soup/ewedu_242.jpg,ewedu soup,ewedu soup,1.0
+train/ewedu soup/ewedu_252.jpg,ewedu soup,ewedu soup,1.0
+train/ewedu soup/ewedu_261.jpg,ewedu soup,ewedu soup,1.0
+train/ewedu soup/ewedu_37.jpg,ewedu soup,ewedu soup,0.999
+train/ewedu soup/ewedu_66.jpg,ewedu soup,ewedu soup,0.717
+train/ewedu soup/ewedu_96.jpg,ewedu soup,ewedu soup,0.989
+train/jollof rice/jollof_104.jpg,jollof rice,jollof rice,1.0
+train/jollof rice/jollof_105.jpg,jollof rice,jollof rice,1.0
+train/jollof rice/jollof_114.jpg,jollof rice,jollof rice,0.999
+train/jollof rice/jollof_12.jpg,jollof rice,jollof rice,1.0
+train/jollof rice/jollof_124.jpg,jollof rice,jollof rice,0.999
+train/jollof rice/jollof_128.jpg,jollof rice,jollof rice,0.972
+train/jollof rice/jollof_145.jpg,jollof rice,jollof rice,1.0
+train/jollof rice/jollof_166.jpg,jollof rice,jollof rice,1.0
+train/jollof rice/jollof_168.jpg,jollof rice,jollof rice,0.998
+train/jollof rice/jollof_174.jpg,jollof rice,jollof rice,1.0
+train/jollof rice/jollof_19.jpg,jollof rice,jollof rice,1.0
+train/jollof rice/jollof_193.jpg,jollof rice,jollof rice,0.995
+train/jollof rice/jollof_227.jpg,jollof rice,jollof rice,0.587
+train/jollof rice/jollof_230.jpg,jollof rice,jollof rice,1.0
+train/jollof rice/jollof_239.jpg,jollof rice,jollof rice,0.998
+train/jollof rice/jollof_247.jpg,jollof rice,jollof rice,0.999
+train/jollof rice/jollof_256.jpg,jollof rice,jollof rice,0.999
+train/jollof rice/jollof_263.jpg,jollof rice,jollof rice,0.996
+train/jollof rice/jollof_279.jpg,jollof rice,jollof rice,0.809
+train/jollof rice/jollof_287.jpg,jollof rice,jollof rice,1.0
+train/jollof rice/jollof_293.jpg,jollof rice,jollof rice,1.0
+train/jollof rice/jollof_299.jpg,jollof rice,jollof rice,1.0
+train/jollof rice/jollof_304.jpg,jollof rice,jollof rice,0.988
+train/jollof rice/jollof_340.jpg,jollof rice,jollof rice,1.0
+train/jollof rice/jollof_349.jpg,jollof rice,jollof rice,1.0
+train/jollof rice/jollof_350.jpg,jollof rice,jollof rice,1.0
+train/jollof rice/jollof_40.jpg,jollof rice,jollof rice,1.0
+train/jollof rice/jollof_42.jpg,jollof rice,jollof rice,0.743
+train/jollof rice/jollof_56.jpg,jollof rice,jollof rice,0.993
+train/jollof rice/jollof_68.jpg,jollof rice,jollof rice,0.998
+train/jollof rice/jollof_80.jpg,jollof rice,jollof rice,0.997
+train/masa/Image_1.jpg,masa,masa,0.999
+train/masa/Image_111.webp,masa,masa,0.995
+train/masa/Image_118.webp,masa,masa,0.998
+train/masa/Image_3.jpg,masa,masa,0.882
+train/masa/Image_4.jpg,masa,masa,0.75
+train/masa/Image_45.jpg,masa,masa,0.995
+train/masa/Image_60 (2).jpg,masa,masa,0.957
+train/masa/Image_77.jpg,masa,masa,0.997
+train/masa/Image_88.jpg,masa,masa,0.966
+train/masa/Image_97.JPG,masa,banga soup,0.863
+train/masa/masa food_16.jpg,masa,masa,0.955
+train/moimoi/moimoi_114.jpg,moimoi,moimoi,0.957
+train/moimoi/moimoi_115.jpg,moimoi,moimoi,0.862
+train/moimoi/moimoi_157.jpg,moimoi,moimoi,0.999
+train/moimoi/moimoi_159.jpg,moimoi,moimoi,1.0
+train/moimoi/moimoi_16.jpg,moimoi,moimoi,0.967
+train/moimoi/moimoi_170.jpg,moimoi,moimoi,1.0
+train/moimoi/moimoi_186.jpg,moimoi,moimoi,0.992
+train/moimoi/moimoi_48.jpg,moimoi,moimoi,0.984
+train/moimoi/moimoi_58.jpg,moimoi,moimoi,0.746
+train/moimoi/moimoi_61.jpg,moimoi,moimoi,0.86
+train/moimoi/moimoi_7.jpg,moimoi,masa,0.844
+train/moimoi/moimoi_70.jpg,moimoi,ogbono soup,0.904
+train/moimoi/moimoi_81.jpg,moimoi,moimoi,0.957
+train/moimoi/moimoi_88.jpg,moimoi,moimoi,0.994
+train/ogbono soup/ogbono_100.jpg,ogbono soup,ogbono soup,0.969
+train/ogbono soup/ogbono_124.jpg,ogbono soup,ogbono soup,0.987
+train/ogbono soup/ogbono_145.jpg,ogbono soup,ogbono soup,0.986
+train/ogbono soup/ogbono_182.jpg,ogbono soup,ogbono soup,0.997
+train/ogbono soup/ogbono_188.jpg,ogbono soup,ogbono soup,0.999
+train/ogbono soup/ogbono_191.jpg,ogbono soup,ogbono soup,0.983
+train/ogbono soup/ogbono_197.jpg,ogbono soup,ogbono soup,1.0
+train/ogbono soup/ogbono_221.jpg,ogbono soup,ogbono soup,0.999
+train/ogbono soup/ogbono_286.jpg,ogbono soup,ogbono soup,0.999
+train/ogbono soup/ogbono_293.jpg,ogbono soup,ogbono soup,0.778
+train/ogbono soup/ogbono_314.jpg,ogbono soup,ogbono soup,0.98
+train/ogbono soup/ogbono_46.jpg,ogbono soup,ogbono soup,0.99
+train/ogbono soup/ogbono_74.jpg,ogbono soup,ogbono soup,0.994
+train/ogbono soup/ogbono_82.jpg,ogbono soup,ogbono soup,0.994
+train/ogbono soup/ogbono_86.jpg,ogbono soup,ogbono soup,0.995
+train/ogbono soup/ogbono_88.jpg,ogbono soup,ogbono soup,0.886
+train/okra soup/okra_14.jpg,okra soup,okra soup,0.553
+train/okra soup/okra_169.jpg,okra soup,okra soup,1.0
+train/okra soup/okra_173.jpg,okra soup,okra soup,0.998
+train/okra soup/okra_18.jpg,okra soup,okra soup,0.991
+train/okra soup/okra_20.jpg,okra soup,okra soup,0.9
+train/okra soup/okra_202.jpg,okra soup,okra soup,0.999
+train/okra soup/okra_240.jpg,okra soup,ogbono soup,0.799
+train/okra soup/okra_254.jpg,okra soup,okra soup,0.985
+train/okra soup/okra_282.jpg,okra soup,okra soup,0.969
+train/okra soup/okra_292.jpg,okra soup,ogbono soup,0.914
+train/okra soup/okra_329.jpg,okra soup,ogbono soup,0.519
+train/okra soup/okra_33.jpg,okra soup,okra soup,0.996
+train/okra soup/okra_345.jpg,okra soup,okra soup,0.98
+train/okra soup/okra_349.jpg,okra soup,okra soup,0.725
+train/okra soup/okra_67.jpg,okra soup,okra soup,0.935
+train/okra soup/okra_97.jpg,okra soup,okra soup,0.997
