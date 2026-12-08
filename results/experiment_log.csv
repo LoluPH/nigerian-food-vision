@@ -1,1 +1,2 @@
 run_id,model,frozen_layers,lr,batch_size,epochs,augmentation,seed,best_val_acc,train_time_min,notes
+run01,"ResNet-18 ImageNet, no training",all (no training),-,32,0,off,42,,0,zero-shot: 69% of top-1 labels are food; most common 'plate'; no Nigerian class exists in ImageNet
