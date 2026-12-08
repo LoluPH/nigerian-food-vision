@@ -29,7 +29,31 @@ Model weights are stored on Google Drive, not in git.
 ## Reproduce
 
 1. Get the data: see [`data/README.md`](data/README.md).
-2. Open `notebooks/` in Google Colab with a GPU runtime, then **Runtime → Run all**.
+2. Open `notebooks/nigerian_food_vision.ipynb` in Google Colab with a GPU runtime, then **Runtime → Run all**.
+
+### One-time Colab setup (author's workflow)
+
+The repo is cloned into Google Drive so the notebook, results and git live together. A fine-grained GitHub token (this repo only, *Contents: read & write*) is stored in Colab **Secrets** as `GH_TOKEN`. Run once in a blank Colab notebook:
+
+```python
+from google.colab import drive, userdata
+import subprocess, os
+drive.mount("/content/drive")
+root = "/content/drive/MyDrive/nigerian-food-vision"
+os.makedirs(root, exist_ok=True)
+tok = userdata.get("GH_TOKEN")
+r = subprocess.run(["git", "clone", f"https://{tok}@github.com/LoluPH/nigerian-food-vision.git", f"{root}/repo"],
+                   capture_output=True, text=True)
+print((r.stdout + r.stderr).replace(tok, "***"))
+for args in (["remote", "set-url", "origin", "https://github.com/LoluPH/nigerian-food-vision.git"],
+             ["config", "user.name", "Peace Isaac"],
+             ["config", "user.email", "7941591+LoluPH@users.noreply.github.com"],
+             ["config", "core.fileMode", "false"]):
+    subprocess.run(["git", "-C", f"{root}/repo", *args])
+print(os.listdir(f"{root}/repo"))
+```
+
+Then open `MyDrive/nigerian-food-vision/repo/notebooks/nigerian_food_vision.ipynb` from Drive (right-click → Open with → Google Colaboratory).
 
 ## Data & licenses
 
