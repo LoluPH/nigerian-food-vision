@@ -1,0 +1,345 @@
+rel_path,label,orig_split,dup_group,reason
+test/akara/akara_161.jpg,akara,test,7,duplicate
+test/banga soup/banga_87.jpg,banga soup,test,14,duplicate
+test/egusi soup/egusi_382.jpg,egusi soup,test,44,duplicate
+test/egusi soup/egusi_383.jpg,egusi soup,test,45,duplicate
+test/egusi soup/egusi_384.jpg,egusi soup,test,46,duplicate
+test/egusi soup/egusi_394.jpg,egusi soup,test,51,duplicate
+test/ewedu soup/ewedu_272.jpg,ewedu soup,test,53,duplicate
+test/ewedu soup/ewedu_274.jpg,ewedu soup,test,54,duplicate
+test/ewedu soup/ewedu_287.jpg,ewedu soup,test,58,duplicate
+test/ewedu soup/ewedu_288.jpg,ewedu soup,test,53,duplicate
+test/ewedu soup/ewedu_293.jpg,ewedu soup,test,61,duplicate
+test/ewedu soup/ewedu_294.jpg,ewedu soup,test,52,duplicate
+test/ewedu soup/ewedu_296.jpg,ewedu soup,test,62,duplicate
+test/jollof rice/jollof_354.jpg,jollof rice,test,66,duplicate
+test/jollof rice/jollof_358.jpg,jollof rice,test,70,duplicate
+test/jollof rice/jollof_360.jpg,jollof rice,test,66,duplicate
+test/jollof rice/jollof_365.jpg,jollof rice,test,72,duplicate
+test/jollof rice/jollof_375.jpg,jollof rice,test,78,duplicate
+test/jollof rice/jollof_376.jpg,jollof rice,test,79,duplicate
+test/jollof rice/jollof_381.jpg,jollof rice,test,77,duplicate
+test/jollof rice/jollof_387.jpg,jollof rice,test,88,duplicate
+test/moimoi/moimoi_188.jpg,moimoi,test,103,duplicate
+test/moimoi/moimoi_212.jpg,moimoi,test,112,duplicate
+test/ogbono soup/ogbono_350.jpg,ogbono soup,test,125,label_conflict
+test/ogbono soup/ogbono_352.jpg,ogbono soup,test,126,duplicate
+test/ogbono soup/ogbono_356.jpg,ogbono soup,test,130,label_conflict
+test/okra soup/okra_370.jpg,okra soup,test,139,duplicate
+test/okra soup/okra_388.jpg,okra soup,test,147,duplicate
+train/akara/akara_105.jpg,akara,train,154,duplicate
+train/akara/akara_106.jpg,akara,train,155,duplicate
+train/akara/akara_108.jpg,akara,train,0,duplicate
+train/akara/akara_112.jpg,akara,train,158,duplicate
+train/akara/akara_125.jpg,akara,train,1,duplicate
+train/akara/akara_131.jpg,akara,train,174,duplicate
+train/akara/akara_134.jpg,akara,train,177,duplicate
+train/akara/akara_135.jpg,akara,train,178,duplicate
+train/akara/akara_137.jpg,akara,train,179,duplicate
+train/akara/akara_138.jpg,akara,train,177,duplicate
+train/akara/akara_140.jpg,akara,train,166,duplicate
+train/akara/akara_141.jpg,akara,train,158,duplicate
+train/akara/akara_142.jpg,akara,train,157,duplicate
+train/akara/akara_144.jpg,akara,train,148,duplicate
+train/akara/akara_145.jpg,akara,train,182,duplicate
+train/akara/akara_148.jpg,akara,train,154,duplicate
+train/akara/akara_149.jpg,akara,train,185,duplicate
+train/akara/akara_17.jpg,akara,train,167,duplicate
+train/akara/akara_47.jpg,akara,train,168,duplicate
+train/akara/akara_62.jpg,akara,train,0,duplicate
+train/akara/akara_71.jpg,akara,train,169,duplicate
+train/akara/akara_86.jpg,akara,train,182,duplicate
+train/akara/akara_93.jpg,akara,train,195,duplicate
+train/akara/akara_95.jpg,akara,train,151,duplicate
+train/banga soup/banga_28.jpg,banga soup,train,266,duplicate
+train/banga soup/banga_41.jpg,banga soup,train,278,duplicate
+train/banga soup/banga_51.jpg,banga soup,train,272,duplicate
+train/banga soup/banga_53.jpg,banga soup,train,258,duplicate
+train/banga soup/banga_62.jpg,banga soup,train,300,duplicate
+train/banga soup/banga_69.jpg,banga soup,train,307,duplicate
+train/banga soup/banga_70.jpg,banga soup,train,300,duplicate
+train/banga soup/banga_71.jpg,banga soup,train,18,duplicate
+train/banga soup/banga_74.jpg,banga soup,train,274,duplicate
+train/banga soup/banga_76.jpg,banga soup,train,298,duplicate
+train/banga soup/banga_85.jpg,banga soup,train,300,duplicate
+train/edikaikong soup/edikaikong_14.jpg,edikaikong soup,train,323,duplicate
+train/edikaikong soup/edikaikong_21.jpg,edikaikong soup,train,29,duplicate
+train/edikaikong soup/edikaikong_32.jpg,edikaikong soup,train,332,duplicate
+train/edikaikong soup/edikaikong_38.jpg,edikaikong soup,train,323,duplicate
+train/edikaikong soup/edikaikong_40.jpg,edikaikong soup,train,340,duplicate
+train/edikaikong soup/edikaikong_43.jpg,edikaikong soup,train,347,duplicate
+train/edikaikong soup/edikaikong_61.jpg,edikaikong soup,train,364,duplicate
+train/edikaikong soup/edikaikong_63.jpg,edikaikong soup,train,347,duplicate
+train/edikaikong soup/edikaikong_7.jpg,edikaikong soup,train,337,duplicate
+train/edikaikong soup/edikaikong_71.jpg,edikaikong soup,train,351,duplicate
+train/edikaikong soup/edikaikong_73.jpg,edikaikong soup,train,355,duplicate
+train/edikaikong soup/edikaikong_74.jpg,edikaikong soup,train,355,duplicate
+train/edikaikong soup/edikaikong_76.jpg,edikaikong soup,train,28,duplicate
+train/edikaikong soup/edikaikong_9.jpg,edikaikong soup,train,357,duplicate
+train/egusi soup/egusi_128.jpg,egusi soup,train,394,duplicate
+train/egusi soup/egusi_140.jpg,egusi soup,train,398,duplicate
+train/egusi soup/egusi_141.jpg,egusi soup,train,415,duplicate
+train/egusi soup/egusi_17.jpg,egusi soup,train,46,duplicate
+train/egusi soup/egusi_181.jpg,egusi soup,train,415,duplicate
+train/egusi soup/egusi_182.jpg,egusi soup,train,433,duplicate
+train/egusi soup/egusi_203.jpg,egusi soup,train,410,duplicate
+train/egusi soup/egusi_219.jpg,egusi soup,train,446,duplicate
+train/egusi soup/egusi_241.jpg,egusi soup,train,36,duplicate
+train/egusi soup/egusi_25.jpg,egusi soup,train,464,duplicate
+train/egusi soup/egusi_26.jpg,egusi soup,train,444,duplicate
+train/egusi soup/egusi_264.jpg,egusi soup,train,469,duplicate
+train/egusi soup/egusi_3.jpg,egusi soup,train,470,duplicate
+train/egusi soup/egusi_30.jpg,egusi soup,train,43,duplicate
+train/egusi soup/egusi_301.jpg,egusi soup,train,410,duplicate
+train/egusi soup/egusi_44.jpg,egusi soup,train,40,duplicate
+train/egusi soup/egusi_50.jpg,egusi soup,train,50,duplicate
+train/egusi soup/egusi_64.jpg,egusi soup,train,444,duplicate
+train/egusi soup/egusi_67.jpg,egusi soup,train,51,duplicate
+train/egusi soup/egusi_74.jpg,egusi soup,train,444,duplicate
+train/egusi soup/egusi_77.jpg,egusi soup,train,532,duplicate
+train/egusi soup/egusi_97.jpg,egusi soup,train,415,duplicate
+train/ewedu soup/ewedu_10.jpg,ewedu soup,train,62,duplicate
+train/ewedu soup/ewedu_102.jpg,ewedu soup,train,58,duplicate
+train/ewedu soup/ewedu_109.jpg,ewedu soup,train,53,duplicate
+train/ewedu soup/ewedu_117.jpg,ewedu soup,train,61,duplicate
+train/ewedu soup/ewedu_119.jpg,ewedu soup,train,62,duplicate
+train/ewedu soup/ewedu_122.jpg,ewedu soup,train,58,duplicate
+train/ewedu soup/ewedu_127.jpg,ewedu soup,train,56,duplicate
+train/ewedu soup/ewedu_128.jpg,ewedu soup,train,561,duplicate
+train/ewedu soup/ewedu_140.jpg,ewedu soup,train,61,duplicate
+train/ewedu soup/ewedu_15.jpg,ewedu soup,train,548,duplicate
+train/ewedu soup/ewedu_156.jpg,ewedu soup,train,59,duplicate
+train/ewedu soup/ewedu_159.jpg,ewedu soup,train,65,duplicate
+train/ewedu soup/ewedu_16.jpg,ewedu soup,train,63,duplicate
+train/ewedu soup/ewedu_165.jpg,ewedu soup,train,571,duplicate
+train/ewedu soup/ewedu_166.jpeg,ewedu soup,train,558,duplicate
+train/ewedu soup/ewedu_175.jpg,ewedu soup,train,62,duplicate
+train/ewedu soup/ewedu_176.jpeg,ewedu soup,train,582,duplicate
+train/ewedu soup/ewedu_18.jpg,ewedu soup,train,586,duplicate
+train/ewedu soup/ewedu_180.jpeg,ewedu soup,train,54,duplicate
+train/ewedu soup/ewedu_181.jpg,ewedu soup,train,55,duplicate
+train/ewedu soup/ewedu_182.jpg,ewedu soup,train,587,duplicate
+train/ewedu soup/ewedu_188.jpeg,ewedu soup,train,589,duplicate
+train/ewedu soup/ewedu_190.jpg,ewedu soup,train,52,duplicate
+train/ewedu soup/ewedu_191.jpeg,ewedu soup,train,589,duplicate
+train/ewedu soup/ewedu_2.jpg,ewedu soup,train,58,duplicate
+train/ewedu soup/ewedu_214.jpg,ewedu soup,train,59,duplicate
+train/ewedu soup/ewedu_215.jpg,ewedu soup,train,570,duplicate
+train/ewedu soup/ewedu_218.jpg,ewedu soup,train,599,duplicate
+train/ewedu soup/ewedu_219.jpg,ewedu soup,train,52,duplicate
+train/ewedu soup/ewedu_223.jpg,ewedu soup,train,545,duplicate
+train/ewedu soup/ewedu_23.jpg,ewedu soup,train,547,duplicate
+train/ewedu soup/ewedu_237.jpg,ewedu soup,train,570,duplicate
+train/ewedu soup/ewedu_24.jpg,ewedu soup,train,587,duplicate
+train/ewedu soup/ewedu_246.jpg,ewedu soup,train,559,duplicate
+train/ewedu soup/ewedu_247.jpg,ewedu soup,train,550,duplicate
+train/ewedu soup/ewedu_253.jpg,ewedu soup,train,563,duplicate
+train/ewedu soup/ewedu_255.jpg,ewedu soup,train,586,duplicate
+train/ewedu soup/ewedu_260.jpg,ewedu soup,train,610,duplicate
+train/ewedu soup/ewedu_262.jpg,ewedu soup,train,589,duplicate
+train/ewedu soup/ewedu_264.jpg,ewedu soup,train,52,duplicate
+train/ewedu soup/ewedu_29.jpg,ewedu soup,train,557,duplicate
+train/ewedu soup/ewedu_3.jpg,ewedu soup,train,613,duplicate
+train/ewedu soup/ewedu_31.jpg,ewedu soup,train,563,duplicate
+train/ewedu soup/ewedu_35.jpg,ewedu soup,train,53,duplicate
+train/ewedu soup/ewedu_39.jpg,ewedu soup,train,586,duplicate
+train/ewedu soup/ewedu_45.jpg,ewedu soup,train,550,duplicate
+train/ewedu soup/ewedu_52.jpg,ewedu soup,train,580,duplicate
+train/ewedu soup/ewedu_53.jpg,ewedu soup,train,564,duplicate
+train/ewedu soup/ewedu_55.jpg,ewedu soup,train,53,duplicate
+train/ewedu soup/ewedu_58.jpg,ewedu soup,train,563,duplicate
+train/ewedu soup/ewedu_62.jpg,ewedu soup,train,576,duplicate
+train/ewedu soup/ewedu_63.jpg,ewedu soup,train,52,duplicate
+train/ewedu soup/ewedu_64.jpg,ewedu soup,train,568,duplicate
+train/ewedu soup/ewedu_65.jpg,ewedu soup,train,560,duplicate
+train/ewedu soup/ewedu_70.jpg,ewedu soup,train,580,duplicate
+train/ewedu soup/ewedu_80.jpg,ewedu soup,train,555,duplicate
+train/ewedu soup/ewedu_81.jpg,ewedu soup,train,586,duplicate
+train/ewedu soup/ewedu_82.jpg,ewedu soup,train,59,duplicate
+train/ewedu soup/ewedu_83.jpg,ewedu soup,train,571,duplicate
+train/ewedu soup/ewedu_86.jpg,ewedu soup,train,614,duplicate
+train/ewedu soup/ewedu_90.jpg,ewedu soup,train,570,duplicate
+train/ewedu soup/ewedu_95.jpg,ewedu soup,train,610,duplicate
+train/ewedu soup/ewedu_97.jpg,ewedu soup,train,553,duplicate
+train/ewedu soup/ewedu_98.jpg,ewedu soup,train,601,duplicate
+train/jollof rice/jollof_107.jpg,jollof rice,train,84,duplicate
+train/jollof rice/jollof_130.jpg,jollof rice,train,644,duplicate
+train/jollof rice/jollof_154.jpg,jollof rice,train,662,duplicate
+train/jollof rice/jollof_179.jpg,jollof rice,train,634,duplicate
+train/jollof rice/jollof_180.jpg,jollof rice,train,72,duplicate
+train/jollof rice/jollof_182.jpg,jollof rice,train,683,duplicate
+train/jollof rice/jollof_189.jpg,jollof rice,train,686,duplicate
+train/jollof rice/jollof_192.jpg,jollof rice,train,643,duplicate
+train/jollof rice/jollof_198.jpg,jollof rice,train,654,duplicate
+train/jollof rice/jollof_199.jpg,jollof rice,train,651,duplicate
+train/jollof rice/jollof_231.jpg,jollof rice,train,667,duplicate
+train/jollof rice/jollof_245.jpg,jollof rice,train,75,duplicate
+train/jollof rice/jollof_261.jpg,jollof rice,train,735,duplicate
+train/jollof rice/jollof_264.jpg,jollof rice,train,639,duplicate
+train/jollof rice/jollof_269.jpg,jollof rice,train,715,duplicate
+train/jollof rice/jollof_275.jpg,jollof rice,train,672,duplicate
+train/jollof rice/jollof_284.jpg,jollof rice,train,630,duplicate
+train/jollof rice/jollof_285.jpg,jollof rice,train,84,duplicate
+train/jollof rice/jollof_289.jpg,jollof rice,train,85,duplicate
+train/jollof rice/jollof_335.jpg,jollof rice,train,633,duplicate
+train/jollof rice/jollof_337.jpg,jollof rice,train,718,duplicate
+train/jollof rice/jollof_339.jpg,jollof rice,train,690,duplicate
+train/jollof rice/jollof_344.jpg,jollof rice,train,788,duplicate
+train/jollof rice/jollof_352.jpg,jollof rice,train,787,duplicate
+train/jollof rice/jollof_37.jpg,jollof rice,train,782,duplicate
+train/jollof rice/jollof_43.jpg,jollof rice,train,737,duplicate
+train/jollof rice/jollof_5.jpg,jollof rice,train,802,duplicate
+train/jollof rice/jollof_51.jpg,jollof rice,train,722,duplicate
+train/jollof rice/jollof_52.jpg,jollof rice,train,656,duplicate
+train/jollof rice/jollof_53.jpg,jollof rice,train,640,duplicate
+train/jollof rice/jollof_55.jpg,jollof rice,train,710,duplicate
+train/jollof rice/jollof_59.jpg,jollof rice,train,633,duplicate
+train/jollof rice/jollof_61.jpg,jollof rice,train,643,duplicate
+train/jollof rice/jollof_63.jpg,jollof rice,train,653,duplicate
+train/jollof rice/jollof_64.jpg,jollof rice,train,82,duplicate
+train/jollof rice/jollof_66.jpg,jollof rice,train,664,duplicate
+train/jollof rice/jollof_81.jpg,jollof rice,train,814,duplicate
+train/jollof rice/jollof_84.jpg,jollof rice,train,739,duplicate
+train/jollof rice/jollof_86.jpg,jollof rice,train,656,duplicate
+train/jollof rice/jollof_88.jpg,jollof rice,train,804,duplicate
+train/jollof rice/jollof_90.jpg,jollof rice,train,72,duplicate
+train/jollof rice/jollof_91.jpg,jollof rice,train,665,duplicate
+train/jollof rice/jollof_92.jpg,jollof rice,train,683,duplicate
+train/masa/Image_10.jpg,masa,train,95,duplicate
+train/masa/Image_104.jpg,masa,train,820,duplicate
+train/masa/Image_105.jpg,masa,train,821,duplicate
+train/masa/Image_11 (2).jpg,masa,train,820,duplicate
+train/masa/Image_11.jpg,masa,train,96,duplicate
+train/masa/Image_13.jpg,masa,train,100,duplicate
+train/masa/Image_14.JPG,masa,train,101,duplicate
+train/masa/Image_18.jpg,masa,train,91,duplicate
+train/masa/Image_19.jpg,masa,train,92,duplicate
+train/masa/Image_23.jpeg,masa,train,829,duplicate
+train/masa/Image_23.webp,masa,train,829,duplicate
+train/masa/Image_3 (2).jpg,masa,train,821,duplicate
+train/masa/Image_35.webp,masa,train,829,duplicate
+train/masa/Image_41 (2).jpg,masa,train,841,duplicate
+train/masa/Image_49 (2).jpg,masa,train,821,duplicate
+train/masa/Image_56.webp,masa,train,847,duplicate
+train/masa/Image_59.jpg,masa,train,842,duplicate
+train/masa/Image_62 (2).jpg,masa,train,824,duplicate
+train/masa/Image_65 (2).jpg,masa,train,841,duplicate
+train/masa/Image_66 (2).jpg,masa,train,844,duplicate
+train/masa/Image_67.jpg,masa,train,830,duplicate
+train/masa/Image_70.jpg,masa,train,830,duplicate
+train/masa/Image_72.jpg,masa,train,846,duplicate
+train/masa/Image_75.jpeg,masa,train,829,duplicate
+train/masa/Image_79 (2).jpg,masa,train,837,duplicate
+train/masa/Image_85.jpg,masa,train,842,duplicate
+train/masa/Image_87.jpg,masa,train,826,duplicate
+train/masa/Image_9 (2).jpg,masa,train,842,duplicate
+train/masa/Image_90.webp,masa,train,820,duplicate
+train/masa/masa food_1.jpg,masa,train,821,duplicate
+train/masa/masa food_100.jpg,masa,train,862,duplicate
+train/masa/masa food_102.jpg,masa,train,833,duplicate
+train/masa/masa food_126.jpg,masa,train,827,duplicate
+train/masa/masa food_128.jpg,masa,train,844,duplicate
+train/masa/masa food_139.jpg,masa,train,857,duplicate
+train/masa/masa food_59.jpg,masa,train,839,duplicate
+train/masa/masa food_61.jpg,masa,train,851,duplicate
+train/masa/masa food_81.jpg,masa,train,838,duplicate
+train/masa/masa food_94.jpg,masa,train,826,duplicate
+train/masa/masa food_96.jpg,masa,train,874,duplicate
+train/masa/masa food_98.jpg,masa,train,838,duplicate
+train/masa/masa food_99.jpg,masa,train,852,duplicate
+train/masa/masa hausa food_14.jpg,masa,train,843,duplicate
+train/masa/masa hausa food_16.jpg,masa,train,830,duplicate
+train/masa/masa hausa food_18.jpg,masa,train,841,duplicate
+train/masa/masa hausa food_20.jpg,masa,train,832,duplicate
+train/masa/masa hausa food_25.jpg,masa,train,836,duplicate
+train/masa/masa hausa food_32.jpg,masa,train,838,duplicate
+train/masa/masa hausa food_33.jpg,masa,train,839,duplicate
+train/masa/masa hausa food_39.jpg,masa,train,844,duplicate
+train/masa/masa hausa food_46.jpg,masa,train,848,duplicate
+train/masa/masa hausa food_7.jpg,masa,train,825,duplicate
+train/masa/masa hausa food_8.jpg,masa,train,826,duplicate
+train/masa/masa hausa food_9.jpg,masa,train,827,duplicate
+train/moimoi/moimoi_103.jpg,moimoi,train,108,duplicate
+train/moimoi/moimoi_131.jpg,moimoi,train,105,duplicate
+train/moimoi/moimoi_134.jpg,moimoi,train,896,duplicate
+train/moimoi/moimoi_138.jpg,moimoi,train,900,duplicate
+train/moimoi/moimoi_174.jpg,moimoi,train,106,duplicate
+train/moimoi/moimoi_175.jpg,moimoi,train,107,duplicate
+train/moimoi/moimoi_185.jpg,moimoi,train,114,duplicate
+train/moimoi/moimoi_24.jpg,moimoi,train,902,duplicate
+train/moimoi/moimoi_26.jpg,moimoi,train,934,duplicate
+train/moimoi/moimoi_37.jpg,moimoi,train,896,duplicate
+train/moimoi/moimoi_4.jpg,moimoi,train,949,duplicate
+train/moimoi/moimoi_40.jpg,moimoi,train,923,duplicate
+train/moimoi/moimoi_49.jpg,moimoi,train,932,duplicate
+train/moimoi/moimoi_53.jpg,moimoi,train,951,duplicate
+train/moimoi/moimoi_56.jpg,moimoi,train,923,duplicate
+train/moimoi/moimoi_63.jpg,moimoi,train,958,duplicate
+train/moimoi/moimoi_69.jpg,moimoi,train,957,duplicate
+train/moimoi/moimoi_73.jpg,moimoi,train,943,duplicate
+train/moimoi/moimoi_74.jpg,moimoi,train,916,duplicate
+train/moimoi/moimoi_84.jpg,moimoi,train,950,duplicate
+train/ogbono soup/ogbono_106.jpg,ogbono soup,train,981,duplicate
+train/ogbono soup/ogbono_12.jpg,ogbono soup,train,989,duplicate
+train/ogbono soup/ogbono_121.jpg,ogbono soup,train,115,duplicate
+train/ogbono soup/ogbono_125.jpg,ogbono soup,train,994,duplicate
+train/ogbono soup/ogbono_14.jpg,ogbono soup,train,1003,duplicate
+train/ogbono soup/ogbono_172.jpg,ogbono soup,train,116,duplicate
+train/ogbono soup/ogbono_192.jpg,ogbono soup,train,1029,label_conflict
+train/ogbono soup/ogbono_210.jpg,ogbono soup,train,1007,duplicate
+train/ogbono soup/ogbono_22.jpg,ogbono soup,train,1038,label_conflict
+train/ogbono soup/ogbono_242.jpg,ogbono soup,train,1008,duplicate
+train/ogbono soup/ogbono_246.jpg,ogbono soup,train,132,duplicate
+train/ogbono soup/ogbono_252.jpg,ogbono soup,train,1028,duplicate
+train/ogbono soup/ogbono_269.jpg,ogbono soup,train,986,duplicate
+train/ogbono soup/ogbono_289.jpg,ogbono soup,train,120,duplicate
+train/ogbono soup/ogbono_29.jpg,ogbono soup,train,119,duplicate
+train/ogbono soup/ogbono_292.jpg,ogbono soup,train,126,duplicate
+train/ogbono soup/ogbono_295.jpg,ogbono soup,train,986,duplicate
+train/ogbono soup/ogbono_320.jpg,ogbono soup,train,1060,duplicate
+train/ogbono soup/ogbono_323.jpg,ogbono soup,train,132,duplicate
+train/ogbono soup/ogbono_324.jpg,ogbono soup,train,1072,duplicate
+train/ogbono soup/ogbono_325.jpg,ogbono soup,train,1000,duplicate
+train/ogbono soup/ogbono_326.jpg,ogbono soup,train,1074,duplicate
+train/ogbono soup/ogbono_33.jpg,ogbono soup,train,994,duplicate
+train/ogbono soup/ogbono_334.jpg,ogbono soup,train,125,label_conflict
+train/ogbono soup/ogbono_37.jpg,ogbono soup,train,999,duplicate
+train/ogbono soup/ogbono_39.jpg,ogbono soup,train,994,duplicate
+train/ogbono soup/ogbono_45.jpg,ogbono soup,train,1044,duplicate
+train/ogbono soup/ogbono_49.jpg,ogbono soup,train,996,duplicate
+train/ogbono soup/ogbono_61.jpg,ogbono soup,train,1019,duplicate
+train/ogbono soup/ogbono_63.jpg,ogbono soup,train,1009,duplicate
+train/ogbono soup/ogbono_69.jpg,ogbono soup,train,980,duplicate
+train/ogbono soup/ogbono_71.jpg,ogbono soup,train,1069,duplicate
+train/ogbono soup/ogbono_72.jpg,ogbono soup,train,995,duplicate
+train/ogbono soup/ogbono_8.jpg,ogbono soup,train,1019,duplicate
+train/ogbono soup/ogbono_85.jpg,ogbono soup,train,1069,duplicate
+train/okra soup/okra_100.jpg,okra soup,train,138,duplicate
+train/okra soup/okra_117.jpg,okra soup,train,1109,duplicate
+train/okra soup/okra_118.jpg,okra soup,train,125,label_conflict
+train/okra soup/okra_123.jpg,okra soup,train,130,label_conflict
+train/okra soup/okra_139.jpg,okra soup,train,1116,duplicate
+train/okra soup/okra_141.jpg,okra soup,train,1118,duplicate
+train/okra soup/okra_160.jpg,okra soup,train,1124,duplicate
+train/okra soup/okra_192.jpg,okra soup,train,1108,duplicate
+train/okra soup/okra_196.jpg,okra soup,train,136,duplicate
+train/okra soup/okra_201.jpg,okra soup,train,135,duplicate
+train/okra soup/okra_207.jpg,okra soup,train,1118,duplicate
+train/okra soup/okra_238.jpg,okra soup,train,1147,duplicate
+train/okra soup/okra_242.jpg,okra soup,train,134,duplicate
+train/okra soup/okra_255.jpg,okra soup,train,135,duplicate
+train/okra soup/okra_281.jpg,okra soup,train,141,duplicate
+train/okra soup/okra_294.jpg,okra soup,train,1167,duplicate
+train/okra soup/okra_312.jpg,okra soup,train,1173,duplicate
+train/okra soup/okra_330.jpg,okra soup,train,1029,label_conflict
+train/okra soup/okra_343.jpg,okra soup,train,1106,duplicate
+train/okra soup/okra_352.jpg,okra soup,train,1187,duplicate
+train/okra soup/okra_355.jpg,okra soup,train,1140,duplicate
+train/okra soup/okra_36.jpg,okra soup,train,1123,duplicate
+train/okra soup/okra_38.jpg,okra soup,train,1115,duplicate
+train/okra soup/okra_61.jpg,okra soup,train,1135,duplicate
+train/okra soup/okra_64.jpg,okra soup,train,1175,duplicate
+train/okra soup/okra_71.jpg,okra soup,train,1038,label_conflict
+train/okra soup/okra_72.jpg,okra soup,train,1190,duplicate
+train/okra soup/okra_78.jpg,okra soup,train,134,duplicate
+train/okra soup/okra_8.jpg,okra soup,train,1174,duplicate
