@@ -1,0 +1,29 @@
+# --- Data: never commit images or archives (download script + attribution only) ---
+data/*
+!data/README.md
+!data/download_data.py
+*.zip
+*.jpg
+*.jpeg
+*.png
+*.webp
+!results/plots/*.png
+
+# --- Model weights: too large for git; they live on Google Drive ---
+weights/
+*.pt
+*.pth
+*.ckpt
+
+# --- Python / Jupyter clutter ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini

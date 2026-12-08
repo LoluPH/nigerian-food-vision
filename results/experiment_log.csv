@@ -1,0 +1,1 @@
+run_id,model,frozen_layers,lr,batch_size,epochs,augmentation,seed,best_val_acc,train_time_min,notes
