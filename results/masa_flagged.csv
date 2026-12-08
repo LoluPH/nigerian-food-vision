@@ -1,0 +1,19 @@
+rel_path,label,split,orig_split,kind
+test/masa/masa_13.jpg,masa,train,test,pie/empanada
+test/masa/masa_14.jpg,masa,train,test,pie/empanada
+test/masa/masa_15.jpg,masa,val,test,pie/empanada
+test/masa/masa_16.jpg,masa,train,test,tortilla/dough
+test/masa/masa_17.jpg,masa,val,test,pie/empanada
+test/masa/masa_2.jpg,masa,train,test,pie/empanada
+test/masa/masa_3.jpg,masa,train,test,pie/empanada
+test/masa/masa_43.jpg,masa,train,test,tortilla/dough
+test/masa/masa_45.jpg,masa,train,test,tortilla/dough
+test/masa/masa_5.jpg,masa,train,test,pie/empanada
+test/masa/masa_6.jpg,masa,train,test,pie/empanada
+test/masa/masa_7.jpg,masa,val,test,pie/empanada
+test/masa/masa_8.jpg,masa,train,test,pie/empanada
+train/masa/Image_23.jpg,masa,train,train,pie/empanada
+train/masa/Image_29.JPG,masa,train,train,pie/empanada
+train/masa/Image_3.jpg,masa,test,train,tortilla/dough
+train/masa/Image_4.webp,masa,train,train,tortilla/dough
+train/masa/masa food_13.jpg,masa,val,train,pancakes

@@ -1,0 +1,36 @@
+image_path,multi_label,n_ours,rel,true,single_dish,pred,confidence,correct
+./chownet_images/1.jpg,"Fried Chicken, Jollof Rice",1,chownet_images/1.jpg,jollof rice,False,jollof rice,0.9984701,True
+./chownet_images/10.png,"Fried Beef, Veggie Jollof Rice",1,chownet_images/10.png,jollof rice,False,jollof rice,0.9938605,True
+./chownet_images/17.png,"Diced Fried Plantain, Jollof Rice, Peppered Fried Chicken",1,chownet_images/17.png,jollof rice,False,jollof rice,0.99712986,True
+./chownet_images/20.jpg,Jollof Rice,1,chownet_images/20.jpg,jollof rice,True,jollof rice,0.998315,True
+./chownet_images/21.png,"Diced Fried Plantain, Jollof Rice, Peppered Fried Chicken, Veggie Pasta",1,chownet_images/21.png,jollof rice,False,jollof rice,0.99987805,True
+./chownet_images/25.jpg,"Moi-Moi, Peppered Fried Fish, Stew, White Rice",1,chownet_images/25.jpg,moimoi,False,moimoi,0.7956348,True
+./chownet_images/29.jpg,"Diced Fried Plantain, Fried Chicken, Fried Rice, Jollof Rice",1,chownet_images/29.jpg,jollof rice,False,jollof rice,0.9538742,True
+./chownet_images/31.jpg,"Coleslaw, Diced Fried Plantain, Grilled Chicken, Jollof Rice",1,chownet_images/31.jpg,jollof rice,False,jollof rice,0.97009665,True
+./chownet_images/37.jpg,"Diced Fried Plantain, Jollof Rice, Peppered Cow Skin",1,chownet_images/37.jpg,jollof rice,False,banga soup,0.62285775,False
+./chownet_images/39.jpg,"Diced Fried Plantain, Jollof Rice, Peppered Fried Chicken",1,chownet_images/39.jpg,jollof rice,False,jollof rice,0.9931651,True
+./chownet_images/40.jpg,"Asun, Jollof Rice",1,chownet_images/40.jpg,jollof rice,False,jollof rice,0.9974758,True
+./chownet_images/43.jpg,"Eba, Fried Chicken, Protein, Stew, Vegetable Egusi Soup",1,chownet_images/43.jpg,egusi soup,False,egusi soup,0.7928125,True
+./chownet_images/49.jpg,"Fried Beef, Fufu, Stew, Vegetable Egusi Soup",1,chownet_images/49.jpg,egusi soup,False,jollof rice,0.57793087,False
+./chownet_images/55.jpg,"Asun, Diced Fried Plantain, Fried Chicken, Fried Rice, Jollof Rice",1,chownet_images/55.jpg,jollof rice,False,jollof rice,0.9999968,True
+./chownet_images/58.jpeg,"Cow Skin, Dry Fish, Snail, Stock Fish, Vegetable Egusi Soup",1,chownet_images/58.jpeg,egusi soup,False,egusi soup,0.9736134,True
+./chownet_images/60.jpg,"Amala, Peppered Boiled Chicken, Stew, Vegetable Egusi Soup",1,chownet_images/60.jpg,egusi soup,False,egusi soup,0.5844248,True
+./chownet_images/61.jpg,"Diced Fried Plantain, Grilled Chicken, Jollof Rice, Salad",1,chownet_images/61.jpg,jollof rice,False,jollof rice,0.9674849,True
+./chownet_images/66.jpg,"Fried Chicken, Fried Fish, Jollof Rice, Prawn, Veggie Stir-fry",1,chownet_images/66.jpg,jollof rice,False,banga soup,0.4412856,False
+./chownet_images/71.jpg,"Diced Fried Plantain, Fried Chicken, Fried Rice, Jollof Rice",1,chownet_images/71.jpg,jollof rice,False,jollof rice,0.99999416,True
+./chownet_images/72.jpg,Jollof Rice,1,chownet_images/72.jpg,jollof rice,True,jollof rice,0.9999988,True
+./chownet_images/73.jpg,"Cow Skin, Dry Fish, Stock Fish, Vegetable Egusi Soup",1,chownet_images/73.jpg,egusi soup,False,egusi soup,0.9566606,True
+./chownet_images/76.jpg,"Jollof Rice, Other, Salad",1,chownet_images/76.jpg,jollof rice,False,jollof rice,0.9806115,True
+./chownet_images/80.jpg,Jollof Rice,1,chownet_images/80.jpg,jollof rice,True,jollof rice,0.9999614,True
+./chownet_images/81.jpg,"Moi-Moi, Pap and Milk, Peppered Fried Fish, Stew",1,chownet_images/81.jpg,moimoi,False,moimoi,0.7190807,True
+./chownet_images/86.jpg,"Diced Fried Plantain, Fried Chicken, Fried Rice, Jollof Rice",1,chownet_images/86.jpg,jollof rice,False,akara,0.7176271,False
+./chownet_images/91.jpg,"Diced Fried Plantain, Jollof Rice, Peppered Fried Chicken, Veggie Pasta",1,chownet_images/91.jpg,jollof rice,False,jollof rice,0.98715913,True
+./chownet_images/92.jpg,"Grilled Chicken, Veggie Jollof Rice",1,chownet_images/92.jpg,jollof rice,False,jollof rice,0.99148643,True
+./chownet_images/94.jpg,"Amala, Ewedu, Gbegiri, Protein, Tomato Soup",1,chownet_images/94.jpg,ewedu soup,False,banga soup,0.48578194,False
+./chownet_images/102.jpg,"Cow Skin, Dry Fish, Eba, Snail, Stock Fish, Vegetable Egusi Soup",1,chownet_images/102.jpg,egusi soup,False,banga soup,0.35384122,False
+./chownet_images/108.jpg,"Boiled Egg, Moi-Moi, Plain Beans, Sliced Fried Plaintain, Sliced Fried Plantain, Stew",1,chownet_images/108.jpg,moimoi,False,akara,0.43489635,False
+./chownet_images/109.jpg,"Fried Chicken, Fried Rice, Jollof Rice, Spring Roll",1,chownet_images/109.jpg,jollof rice,False,jollof rice,0.9999099,True
+./chownet_images/110.png,"Diced Fried Plantain, Fried Chicken, Fried Rice, Jollof Pasta, Jollof Rice",1,chownet_images/110.png,jollof rice,False,jollof rice,0.9999808,True
+./chownet_images/112.jpg,"Protein, Stew, Vegetable Egusi Soup",1,chownet_images/112.jpg,egusi soup,False,egusi soup,0.93431544,True
+./chownet_images/114.jpg,"Boiled Egg, Egg Yolk, Jollof Rice, Stew",1,chownet_images/114.jpg,jollof rice,False,jollof rice,0.5164594,True
+./chownet_images/116.jpg,"Diced Fried Plantain, Fried Chicken, Fried Rice, Jollof Rice",1,chownet_images/116.jpg,jollof rice,False,jollof rice,0.4926272,True
