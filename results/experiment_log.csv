@@ -1,2 +1,3 @@
 run_id,model,frozen_layers,lr,batch_size,epochs,augmentation,seed,best_val_acc,train_time_min,notes
-run01,"ResNet-18 ImageNet, no training",all (no training),-,32,0,off,42,,0,zero-shot: 69% of top-1 labels are food; most common 'plate'; no Nigerian class exists in ImageNet
+run01,"ResNet-18 ImageNet, no training",all (no training),-,32,0,off,42,,0.0,zero-shot: 69% of top-1 labels are food; most common 'plate'; no Nigerian class exists in ImageNet
+run02,SmallCNN from scratch (4 conv blocks + GAP),none (all trained),OneCycle max 0.001,32,30,on,42,0.8222,3.4,val macro-F1 0.791
