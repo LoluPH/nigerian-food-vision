@@ -2,7 +2,7 @@
 
 Image classification of 10 Nigerian dishes, framed as a **responsible-AI study of representation bias**: what does an ImageNet-trained model "see" when shown West African food, and how much does a small, culturally specific dataset change that?
 
-> Individual project for MGSC 673 (AI & Deep Learning), McGill MMA. Work in progress.
+> Individual project for MGSC 673 (AI & Deep Learning), McGill MMA. Submitted December 2026.
 
 ## Approach
 
@@ -13,6 +13,8 @@ Image classification of 10 Nigerian dishes, framed as a **responsible-AI study o
 | 3 | ResNet-18 feature extraction (frozen backbone, new head) | Transfer learning |
 | 4 | ResNet-18 fine-tuning (last block unfrozen, lower LR) | Transfer learning |
 | 5 | Data augmentation on vs off | Controlled experiment |
+
+![Architecture of the final model](results/plots/architecture.png)
 
 Evaluation covers learning curves, a confusion matrix, per-class accuracy, a gallery of wrong predictions, Grad-CAM, and an external test on CHOWNET-V1.
 
