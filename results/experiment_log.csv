@@ -1,6 +1,6 @@
 run_id,model,frozen_layers,lr,batch_size,epochs,augmentation,seed,best_val_acc,train_time_min,notes
-run04,ResNet-18 fine-tune (layer4 + head),conv1-layer3,layer4 0.0001 / head 0.001,32,15,on,42,0.95,1.31,val macro-F1 0.944
 run05,ResNet-18 fine-tune (layer4 + head),conv1-layer3,layer4 0.0001 / head 0.001,32,15,off,42,0.9278,0.78,val macro-F1 0.912
 run01,"ResNet-18 ImageNet, no training",all (no training),-,32,0,off,42,,0.0,zero-shot: 69% of top-1 labels are food; most common 'plate'; no Nigerian class exists in ImageNet
 run02,SmallCNN from scratch (4 conv blocks + GAP),none (all trained),OneCycle max 0.001,32,30,on,42,0.8222,3.05,val macro-F1 0.791
 run03,"ResNet-18 feature extraction (frozen backbone, new head)",all conv layers (conv1-layer4),0.001,32,15,on,42,0.8667,1.22,val macro-F1 0.844
+run04,ResNet-18 fine-tune (layer4 + head),conv1-layer3,layer4 0.0001 / head 0.001,32,15,on,42,0.95,1.2,val macro-F1 0.944
